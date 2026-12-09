@@ -32,6 +32,9 @@ def verify():
 
 
 if __name__ == "__main__":
+    if "--print" in sys.argv:
+        print(TEXT)
+        raise SystemExit(0)
     if "--verify" in sys.argv:
         main()
         raise SystemExit(verify())
